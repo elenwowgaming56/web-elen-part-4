@@ -250,8 +250,8 @@ function downloadCV() {
         <div class="section">
             <h3>Pendidikan</h3>
             <div class="grid-2">
-                <div><p><strong>SMK Krian 1 Sidoarjo</strong></p><p>Rekayasa Perangkat Lunak (RPL)</p></div>
-                <div style="text-align: right;"><p>2023 - Sekarang</p><p>Sidoarjo, Jawa Timur</p></div>
+                <div><p><strong>SMK Krian 1 Sidoarjo</strong></p><p>Rekayasa Perangkat Lunak (RPL) / X RPL 1</p></div>
+                <div style="text-align: right;"><p>2026 - Sekarang</p><p>Sidoarjo, Jawa Timur</p></div>
             </div>
         </div>
 
@@ -282,10 +282,10 @@ function downloadCV() {
         <div class="section">
             <h3>Sertifikat</h3>
             <ul>
-                <li>Sertifikat Introduction to HTML (2025)</li>
-                <li>Sertifikat Introduction to CSS (2025)</li>
-                <li>Sertifikat Introduction to Python (2024)</li>
-                <li>Sertifikat Lomba LKS - SMK Krian 1 Sidoarjo (2025)</li>
+                <li>Sertifikat Introduction to HTML (2026)</li>
+                <li>Sertifikat Introduction to CSS (2026)</li>
+                <li>Sertifikat Introduction to Python (2026)</li>
+                <li>Sertifikat Coding Foundations (2026)</li>
             </ul>
         </div>
 
