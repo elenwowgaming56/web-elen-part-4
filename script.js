@@ -326,10 +326,10 @@ function downloadCV() {
         <div class="section">
             <h3>Sertifikat</h3>
             <ul>
-                <li>Sertifikat Introduction to HTML (2025)</li>
-                <li>Sertifikat Introduction to CSS (2025)</li>
-                <li>Sertifikat Introduction to Python (2024)</li>
-                <li>Sertifikat Lomba LKS - SMK Krian 1 Sidoarjo (2025)</li>
+                <li>Sertifikat Introduction to HTML (2026)</li>
+                <li>Sertifikat Introduction to CSS (2026)</li>
+                <li>Sertifikat Introduction to Python (2026)</li>
+                <li>Sertifikat Coding Foundations(2026)</li>
             </ul>
         </div>
 
